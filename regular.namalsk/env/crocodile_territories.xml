@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="2147483392">
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="8055.79" z="7582.59" r="180"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8053.95" z="7595.73" r="100"/>
+    </territory>
+    <territory color="2147483392">
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="8166.70" z="6489.99" r="180"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8093.53" z="8168.74" r="100"/>
+    </territory>
+    <territory color="2147483392">
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="7998.89" z="9158.71" r="180"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="8027.80" z="7013.55" r="100"/>
+    </territory>
+</territory-type>

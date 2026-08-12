@@ -1,0 +1,145 @@
+{
+    "m_Version": 3,
+    "m_TerritoryID": 0,
+    "m_OwnerUID": "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw=",
+    "m_Vehicles": [
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "Boat_01_Camo",
+            "m_Position": [
+                7827.4296875,
+                0.5996479988098145,
+                9435.603515625
+            ],
+            "m_Orientation": [
+                -56.39051818847656,
+                13.51039981842041,
+                4.6905035972595219
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147482767
+            ],
+            "m_SkinName": ""
+        },
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "LKZ_Jeep_Wrangler_Yellow",
+            "m_Position": [
+                7811.7373046875,
+                4.485922336578369,
+                9426.1962890625
+            ],
+            "m_Orientation": [
+                -94.80583190917969,
+                14.515341758728028,
+                -1.7233093976974488
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147483066
+            ],
+            "m_SkinName": ""
+        },
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "RFFSHeli_Bell429",
+            "m_Position": [
+                7812.705078125,
+                16.45905876159668,
+                9433.3984375
+            ],
+            "m_Orientation": [
+                -91.50777435302735,
+                0.931370735168457,
+                0.10861777514219284
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147483092
+            ],
+            "m_SkinName": ""
+        },
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "Van_HiluxCamper_Black",
+            "m_Position": [
+                7813.30322265625,
+                3.9644839763641359,
+                9439.6669921875
+            ],
+            "m_Orientation": [
+                173.35902404785157,
+                0.3334892690181732,
+                -15.927993774414063
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147482910
+            ],
+            "m_SkinName": ""
+        },
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "RFFSHeli_CH47",
+            "m_Position": [
+                7811.8837890625,
+                16.429533004760743,
+                9430.2763671875
+            ],
+            "m_Orientation": [
+                -6.976118564605713,
+                0.29921969771385195,
+                -0.1273043155670166
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147482256
+            ],
+            "m_SkinName": ""
+        },
+        {
+            "m_OwnerUIDs": [
+                "pCp9SXXE_wCpMjKj3x9GnAaYEnuN8Av0MsXnH5HpSFw="
+            ],
+            "m_ClassName": "LM_Tigermoth_MK3",
+            "m_Position": [
+                7830.8017578125,
+                1.255216360092163,
+                9442.9541015625
+            ],
+            "m_Orientation": [
+                112.47561645507813,
+                -8.107876777648926,
+                -13.915120124816895
+            ],
+            "m_GlobalID": [
+                -2147483648,
+                -2147483648,
+                -2147483648,
+                -2147482227
+            ],
+            "m_SkinName": ""
+        }
+    ]
+}
