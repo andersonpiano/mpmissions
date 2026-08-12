@@ -20,6 +20,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="snafu_types.xml" type="types" />
 		<file name="snafu_spawnabletypes.xml" type="spawnabletypes" />
 		<file name="bbp_types.xml" type="types" />
+		<file name="paragon_types.xml" type="types" />
 	</ce>
 	<!-- Copy from here... -->
 	<ce folder="expansion_ce">
